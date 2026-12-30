@@ -1,0 +1,352 @@
+[
+  {
+    "_id": "ITM-1005",
+    "item_type": "Clothing",
+    "name": "Wool Two-Piece Suit",
+    "era": "1960s",
+    "styles": [
+      "formal",
+      "mod"
+    ],
+    "status": "sold",
+    "store_number": 1,
+    "attributes": {
+      "garment_type": "Suit",
+      "fabric": [
+        "wool"
+      ],
+      "lining": "rayon",
+      "size": {
+        "chest_in": 40,
+        "waist_in": 34,
+        "inseam_in": 30
+      }
+    },
+    "provenance": {
+      "intake_id": "INT-0412",
+      "intake_date": {
+        "$date": "2026-05-14T00:00:00Z"
+      },
+      "intake_type": "Consignment",
+      "inspector_id": "E-07",
+      "consignor": {
+        "customer_id": "C-118",
+        "commission_rate": 0.4
+      }
+    },
+    "pricing": {
+      "initial_price": 160,
+      "listed_price": 120,
+      "tag": {
+        "color": "blue",
+        "discount_percent": 25
+      },
+      "price_history": [
+        {
+          "date": {
+            "$date": "2026-06-20T00:00:00Z"
+          },
+          "old_price": 160,
+          "new_price": 140,
+          "manager_id": "E-02",
+          "reason": "30 days unsold"
+        },
+        {
+          "date": {
+            "$date": "2026-07-01T00:00:00Z"
+          },
+          "old_price": 140,
+          "new_price": 120,
+          "manager_id": "E-02",
+          "reason": "tag discount"
+        }
+      ]
+    },
+    "sale": {
+      "sale_id": "S-2210",
+      "date": {
+        "$date": "2026-07-08T00:00:00Z"
+      },
+      "sale_price": 120,
+      "customer_id": "C-051",
+      "payout_id": "P-0093"
+    }
+  },
+  {
+    "_id": "ITM-1003",
+    "item_type": "Clothing",
+    "name": "Floral Maxi Dress",
+    "era": "1970s",
+    "styles": [
+      "bohemian",
+      "casual"
+    ],
+    "status": "in_stock",
+    "store_number": 2,
+    "attributes": {
+      "garment_type": "Dress",
+      "fabric": [
+        "cotton",
+        "polyester"
+      ],
+      "size": {
+        "label": "M",
+        "bust_in": 36,
+        "length_in": 54
+      }
+    },
+    "provenance": {
+      "intake_id": "INT-0388",
+      "intake_date": {
+        "$date": "2026-04-02T00:00:00Z"
+      },
+      "intake_type": "Purchase",
+      "inspector_id": "E-09"
+    },
+    "pricing": {
+      "initial_price": 95,
+      "listed_price": 95,
+      "price_history": []
+    },
+    "rentals": [
+      {
+        "customer_id": "C-204",
+        "rent_date": {
+          "$date": "2026-05-10T00:00:00Z"
+        },
+        "return_date": {
+          "$date": "2026-05-13T00:00:00Z"
+        },
+        "rental_rate": 30,
+        "return_condition": "good"
+      },
+      {
+        "customer_id": "C-231",
+        "rent_date": {
+          "$date": "2026-08-22T00:00:00Z"
+        },
+        "return_date": {
+          "$date": "2026-08-25T00:00:00Z"
+        },
+        "rental_rate": 30,
+        "return_condition": "hem torn"
+      }
+    ],
+    "repairs": [
+      {
+        "repair_id": "R-0571",
+        "date": {
+          "$date": "2026-08-27T00:00:00Z"
+        },
+        "service": "hem repair",
+        "worker_id": "E-04",
+        "cost": 18
+      }
+    ]
+  },
+  {
+    "_id": "ITM-2011",
+    "item_type": "Jewelry",
+    "name": "Turquoise Squash Blossom Necklace",
+    "era": "1960s",
+    "styles": [
+      "formal",
+      "southwestern"
+    ],
+    "status": "in_stock",
+    "store_number": 1,
+    "attributes": {
+      "metal_type": "sterling silver",
+      "length_in": 24,
+      "gemstones": [
+        {
+          "type": "turquoise",
+          "count": 9,
+          "carat_total": 21.5
+        },
+        {
+          "type": "coral",
+          "count": 2,
+          "carat_total": 1.2
+        }
+      ]
+    },
+    "provenance": {
+      "intake_id": "INT-0455",
+      "intake_date": {
+        "$date": "2026-06-03T00:00:00Z"
+      },
+      "intake_type": "Consignment",
+      "inspector_id": "E-07",
+      "consignor": {
+        "customer_id": "C-142",
+        "commission_rate": 0.35
+      }
+    },
+    "appraisal": {
+      "appraiser": "Bay Area Jewelry Appraisals",
+      "date": {
+        "$date": "2026-06-10T00:00:00Z"
+      },
+      "value": 650
+    },
+    "pricing": {
+      "initial_price": 520,
+      "listed_price": 520,
+      "price_history": []
+    }
+  },
+  {
+    "_id": "ITM-3007",
+    "item_type": "Accessory",
+    "name": "Leather Top-Handle Handbag",
+    "era": "1980s",
+    "styles": [
+      "work",
+      "classic"
+    ],
+    "status": "in_stock",
+    "store_number": 2,
+    "attributes": {
+      "accessory_type": "Handbag",
+      "material": "leather",
+      "hardware": "brass",
+      "interior_pockets": 3
+    },
+    "provenance": {
+      "intake_id": "INT-0471",
+      "intake_date": {
+        "$date": "2026-07-19T00:00:00Z"
+      },
+      "intake_type": "Donation",
+      "inspector_id": "E-11"
+    },
+    "condition_notes": [
+      "light scuffing on base",
+      "strap re-stitched",
+      "interior lining clean"
+    ],
+    "photos": [
+      "img/itm3007_front.jpg",
+      "img/itm3007_interior.jpg"
+    ],
+    "pricing": {
+      "initial_price": 75,
+      "listed_price": 60,
+      "tag": {
+        "color": "red",
+        "discount_percent": 20
+      },
+      "price_history": [
+        {
+          "date": {
+            "$date": "2026-09-01T00:00:00Z"
+          },
+          "old_price": 75,
+          "new_price": 60,
+          "manager_id": "E-05",
+          "reason": "slow seller"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "ITM-1020",
+    "item_type": "Clothing",
+    "name": "Lace Wedding Ensemble",
+    "era": "1950s",
+    "styles": [
+      "formal",
+      "bridal"
+    ],
+    "status": "in_stock",
+    "store_number": 1,
+    "attributes": {
+      "garment_type": "Dress",
+      "fabric": [
+        "silk",
+        "lace"
+      ],
+      "size": {
+        "bust_in": 34,
+        "waist_in": 26
+      },
+      "components": [
+        {
+          "piece": "gown"
+        },
+        {
+          "piece": "veil",
+          "length_in": 72
+        },
+        {
+          "piece": "gloves",
+          "material": "satin"
+        }
+      ]
+    },
+    "provenance": {
+      "intake_id": "INT-0302",
+      "intake_date": {
+        "$date": "2026-02-11T00:00:00Z"
+      },
+      "intake_type": "Consignment",
+      "inspector_id": "E-09",
+      "consignor": {
+        "customer_id": "C-097",
+        "commission_rate": 0.4
+      }
+    },
+    "pricing": {
+      "initial_price": 420,
+      "listed_price": 420,
+      "price_history": []
+    },
+    "rentals": [
+      {
+        "customer_id": "C-160",
+        "rent_date": {
+          "$date": "2026-04-24T00:00:00Z"
+        },
+        "return_date": {
+          "$date": "2026-04-27T00:00:00Z"
+        },
+        "rental_rate": 120,
+        "return_condition": "good"
+      },
+      {
+        "customer_id": "C-188",
+        "rent_date": {
+          "$date": "2026-06-12T00:00:00Z"
+        },
+        "return_date": {
+          "$date": "2026-06-15T00:00:00Z"
+        },
+        "rental_rate": 120,
+        "return_condition": "good"
+      },
+      {
+        "customer_id": "C-219",
+        "rent_date": {
+          "$date": "2026-09-18T00:00:00Z"
+        },
+        "return_date": {
+          "$date": "2026-09-21T00:00:00Z"
+        },
+        "rental_rate": 120,
+        "return_condition": "button missing"
+      }
+    ],
+    "repairs": [
+      {
+        "repair_id": "R-0602",
+        "date": {
+          "$date": "2026-09-23T00:00:00Z"
+        },
+        "service": "button replacement",
+        "worker_id": "E-04",
+        "cost": 12
+      }
+    ]
+  }
+]
