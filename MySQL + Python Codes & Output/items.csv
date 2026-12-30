@@ -1,0 +1,49 @@
+﻿Item_ID,Item_Name,Brand,Color,Size,Item_Type,Era,Style
+1001,Wrap Dress,Laura Ashley,Teal,S,Clothing,1970s,bohemian
+1002,Wrap Dress,Diane von Furstenberg,Teal,S,Clothing,1970s,bohemian
+1003,Floral Maxi Dress,Gunne Sax,Rust,M,Clothing,1970s,bohemian
+1004,Prairie Dress,Laura Ashley,Teal,L,Clothing,1970s,bohemian
+1005,Wool Two-Piece Suit,Hart Schaffner Marx,Charcoal,40R,Clothing,1960s,formal
+1006,Prairie Dress,Laura Ashley,Mustard,M,Clothing,1970s,bohemian
+1007,Wrap Dress,Laura Ashley,Burgundy,L,Clothing,1970s,bohemian
+1008,Tiered Midi Dress,Laura Ashley,Burgundy,XS,Clothing,1970s,bohemian
+1009,Wrap Dress,Laura Ashley,Cream,L,Clothing,1970s,bohemian
+1010,Wrap Dress,Gunne Sax,Cream,L,Clothing,1970s,bohemian
+1011,Tiered Midi Dress,Laura Ashley,Cream,M,Clothing,1970s,bohemian
+1012,Wrap Dress,Laura Ashley,Olive,XS,Clothing,1970s,bohemian
+1013,Tiered Midi Dress,Laura Ashley,Mustard,L,Clothing,1970s,bohemian
+1014,Three-Piece Suit,Botany 500,Brown,40R,Clothing,1960s,formal
+1015,Herringbone Suit,Brooks Brothers,Mustard,38R,Clothing,1960s,formal
+1016,Herringbone Suit,Brooks Brothers,Rust,42L,Clothing,1960s,formal
+1017,Shawl-Collar Tuxedo,Hart Schaffner Marx,Olive,40R,Clothing,1960s,formal
+1018,Three-Piece Suit,Brooks Brothers,Ivory,40R,Clothing,1960s,formal
+1019,Herringbone Suit,Brooks Brothers,Cream,38R,Clothing,1960s,formal
+1020,Lace Wedding Ensemble,,Ivory,S,Clothing,1950s,formal
+1021,Slim Mod Suit,Brooks Brothers,Ivory,38R,Clothing,1960s,formal
+1022,Shawl-Collar Tuxedo,Botany 500,Olive,40S,Clothing,1960s,formal
+1023,Slim Mod Suit,Brooks Brothers,Teal,40R,Clothing,1960s,formal
+1024,Herringbone Suit,Botany 500,Cream,42L,Clothing,1960s,formal
+1025,Herringbone Suit,Botany 500,Rust,40S,Clothing,1960s,formal
+1026,Windbreaker,Levi's,Teal,S,Clothing,1980s,casual
+1027,Varsity Jacket,Members Only,Black,S,Clothing,1980s,casual
+1028,Leather Bomber,Wilsons,Olive,S,Clothing,1980s,casual
+1029,Leather Bomber,Members Only,Navy,XL,Clothing,1980s,casual
+1030,Windbreaker,Levi's,Black,XL,Clothing,1980s,casual
+1031,Leather Bomber,Wilsons,Olive,L,Clothing,1980s,casual
+1032,Leather Bomber,Levi's,Brown,XL,Clothing,1980s,casual
+1033,Windbreaker,Members Only,Ivory,XS,Clothing,1980s,casual
+1034,Varsity Jacket,Wilsons,Brown,L,Clothing,1980s,casual
+1035,Varsity Jacket,Members Only,Burgundy,L,Clothing,1980s,casual
+1036,Leather Bomber,Members Only,Rust,XS,Clothing,1980s,casual
+1037,Leather Bomber,Wilsons,Olive,XL,Clothing,1980s,casual
+1038,Straight-Leg Jeans,Guess,Teal,XS,Clothing,1990s,streetwear
+1039,501 Jeans,Levi's,Brown,L,Clothing,1990s,streetwear
+1040,Carpenter Jeans,Calvin Klein,Teal,M,Clothing,1990s,streetwear
+1041,Straight-Leg Jeans,Guess,Burgundy,M,Clothing,1990s,streetwear
+2010,Sterling Cuff Bracelet,,Rust,,Jewelry,1970s,bohemian
+2011,Turquoise Squash Blossom Necklace,,Turquoise,,Jewelry,1960s,formal
+2012,Art Deco Paste Brooch,,Brown,,Jewelry,1930s,formal
+3006,Silk Paisley Scarf,,Olive,,Accessory,1970s,bohemian
+3007,Leather Top-Handle Handbag,,Brown,,Accessory,1980s,work
+3008,Wool Fedora,,Navy,,Accessory,1950s,formal
+3009,Beaded Evening Clutch,,Brown,,Accessory,1960s,formal

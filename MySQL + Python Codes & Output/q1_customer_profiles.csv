@@ -1,0 +1,21 @@
+﻿Customer_ID,Customer_Name,Era,Style,Interactions,Purchases,Rentals,Spend,Days_Since_Last
+23,Lina Walsh,1970s,bohemian,2,2,0,100.00,55
+23,Lina Walsh,1980s,casual,1,1,0,45.00,88
+36,Julia Kim,1990s,streetwear,1,1,0,41.25,89
+36,Julia Kim,1960s,formal,1,1,0,72.50,40
+51,Andre Kowalski,1960s,formal,2,2,0,192.50,152
+51,Andre Kowalski,1980s,casual,1,1,0,57.50,61
+58,Jordan Lopez,1960s,formal,3,1,2,236.25,52
+79,Ethan Santos,1980s,casual,2,2,0,97.50,140
+79,Ethan Santos,1970s,bohemian,2,1,1,86.25,93
+112,Yuki Tanaka,1970s,bohemian,2,2,0,110.00,15
+127,Serena Grant,1990s,streetwear,2,2,0,122.50,17
+127,Serena Grant,1970s,bohemian,1,1,0,45.00,166
+127,Serena Grant,1960s,formal,1,1,0,112.50,17
+160,Olivia Bauer,1980s,casual,3,2,1,148.75,11
+160,Olivia Bauer,1970s,bohemian,1,1,0,86.25,64
+160,Olivia Bauer,1950s,formal,1,0,1,120.00,227
+204,Isaac Huang,1970s,bohemian,2,1,1,67.50,66
+219,Diego Ramirez,1960s,formal,3,0,3,135.00,85
+219,Diego Ramirez,1950s,formal,1,0,1,120.00,80
+219,Diego Ramirez,1980s,casual,1,0,1,25.00,123
